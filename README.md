@@ -11,10 +11,10 @@ Boolean Functions
 •	Y0 = S'.D
 •	Y1 = S.D
 ## Files to be Created
-
 <img width="575" height="65" alt="image" src="https://github.com/user-attachments/assets/04c2d90c-0b6b-4b35-b603-d0e10e1e4f00" />
-```
+
 ## Design / RTL Program
+```
 // gedit mux_demux.v
 module mux2to1 (
     input  wire A,      // input line 0
