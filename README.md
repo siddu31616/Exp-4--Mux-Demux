@@ -86,9 +86,6 @@ module tb4;
     end
 endmodule
 ```
-Truth Table
-
-
 
 ## Truth Table
 
